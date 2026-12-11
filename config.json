@@ -1,0 +1,17 @@
+{
+  "server": {
+    "host": "YOUR_SERVER_IP",
+    "port": 25565,
+    "version": "1.21.4"
+  },
+  "account": {
+    "email": "YOUR_MICROSOFT_EMAIL",
+    "auth": "microsoft"
+  },
+  "bot": {
+    "autoStart": false,
+    "reconnect": true,
+    "reconnectDelayMs": 10000,
+    "afk": true
+  }
+}
